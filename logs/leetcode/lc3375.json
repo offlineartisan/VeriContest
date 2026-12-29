@@ -1,0 +1,15 @@
+{
+  "problem_id": "leetcode/lc3375",
+  "generation_status": "produced",
+  "checks": {
+    "code_tests": {
+      "status": "not_applicable"
+    },
+    "verus": {
+      "status": "pass"
+    },
+    "spec_tests": {
+      "status": "not_applicable"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "scope": "300 Lite ProofGen problems across 15 parallel cleanroom batch agents (20 problems each) + 4 targeted coordinator repairs (lc1925, cf688A, lc53, lc1438)",
+  "problems": 300,
+  "automatic_pass": 300,
+  "verus_check_attempts_total": 530,
+  "verus_check_attempts_mean": 1.767,
+  "verus_check_attempts_max": 8,
+  "first_try_verus_pass": 176,
+  "batch_subagent_llm_calls_total": 370,
+  "batch_subagent_input_tokens_total": 2447244,
+  "batch_subagent_cache_read_tokens_total": 34096716,
+  "batch_subagent_output_tokens_total": 1261918,
+  "notes": "Token totals sum all 15 batch subagent sessions (20 problems each). The 4 targeted coordinator repair steps (lc1925, cf688A, lc53, lc1438) occurred in the coordinator session and are captured in their respective per-problem traces/<pid>.jsonl files.",
+  "batches": [
+    {
+      "batch": "batch_01",
+      "problems": 20,
+      "llm_calls": 24,
+      "input_tokens": 193061,
+      "cache_read_tokens": 2600846,
+      "output_tokens": 106850,
+      "session_trace": "traces/sessions/batch_01.jsonl"
+    },
+    {
+      "batch": "batch_02",
+      "problems": 20,
+      "llm_calls": 24,
+      "input_tokens": 154304,
+      "cache_read_tokens": 1992556,
+      "output_tokens": 70031,
+      "session_trace": "traces/sessions/batch_02.jsonl"
+    },
+    {
+      "batch": "batch_03",
+      "problems": 20,
+      "llm_calls": 25,
+      "input_tokens": 207267,
+      "cache_read_tokens": 2652644,
+      "output_tokens": 115695,
+      "session_trace": "traces/sessions/batch_03.jsonl"
+    },
+    {
+      "batch": "batch_04",
+      "problems": 20,
+      "llm_calls": 25,
+      "input_tokens": 184699,
+      "cache_read_tokens": 2526677,
+      "output_tokens": 94928,
+      "session_trace": "traces/sessions/batch_04.jsonl"
+    },
+    {
+      "batch": "batch_05",
+      "problems": 20,
+      "llm_calls": 28,
+      "input_tokens": 209715,
+      "cache_read_tokens": 3011084,
+      "output_tokens": 119329,
+      "session_trace": "traces/sessions/batch_05.jsonl"
+    },
+    {
+      "batch": "batch_06",
+      "problems": 20,
+      "llm_calls": 31,
+      "input_tokens": 168047,
+      "cache_read_tokens": 2600961,
+      "output_tokens": 65570,
+      "session_trace": "traces/sessions/batch_06.jsonl"
+    },
+    {
+      "batch": "batch_07",
+      "problems": 20,
+      "llm_calls": 21,
+      "input_tokens": 176169,
+      "cache_read_tokens": 2103185,
+      "output_tokens": 94668,
+      "session_trace": "traces/sessions/batch_07.jsonl"
+    },
+    {
+      "batch": "batch_08",
+      "problems": 20,
+      "llm_calls": 24,
+      "input_tokens": 149535,
+      "cache_read_tokens": 2251565,
+      "output_tokens": 94267,
+      "session_trace": "traces/sessions/batch_08.jsonl"
+    },
+    {
+      "batch": "batch_09",
+      "problems": 20,
+      "llm_calls": 22,
+      "input_tokens": 140930,
+      "cache_read_tokens": 2221727,
+      "output_tokens": 88578,
+      "session_trace": "traces/sessions/batch_09.jsonl"
+    },
+    {
+      "batch": "batch_10",
+      "problems": 20,
+      "llm_calls": 22,
+      "input_tokens": 120139,
+      "cache_read_tokens": 1716993,
+      "output_tokens": 65047,
+      "session_trace": "traces/sessions/batch_10.jsonl"
+    },
+    {
+      "batch": "batch_11",
+      "problems": 20,
+      "llm_calls": 21,
+      "input_tokens": 107224,
+      "cache_read_tokens": 1555413,
+      "output_tokens": 55653,
+      "session_trace": "traces/sessions/batch_11.jsonl"
+    },
+    {
+      "batch": "batch_12",
+      "problems": 20,
+      "llm_calls": 22,
+      "input_tokens": 160399,
+      "cache_read_tokens": 2097231,
+      "output_tokens": 76784,
+      "session_trace": "traces/sessions/batch_12.jsonl"
+    },
+    {
+      "batch": "batch_13",
+      "problems": 20,
+      "llm_calls": 26,
+      "input_tokens": 201822,
+      "cache_read_tokens": 2132443,
+      "output_tokens": 61280,
+      "session_trace": "traces/sessions/batch_13.jsonl"
+    },
+    {
+      "batch": "batch_14",
+      "problems": 20,
+      "llm_calls": 22,
+      "input_tokens": 124980,
+      "cache_read_tokens": 1896149,
+      "output_tokens": 68576,
+      "session_trace": "traces/sessions/batch_14.jsonl"
+    },
+    {
+      "batch": "batch_15",
+      "problems": 20,
+      "llm_calls": 33,
+      "input_tokens": 148953,
+      "cache_read_tokens": 2737242,
+      "output_tokens": 84662,
+      "session_trace": "traces/sessions/batch_15.jsonl"
+    }
+  ]
+}

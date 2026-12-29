@@ -1,0 +1,15 @@
+{
+  "problem_id": "codeforces/cf2020B",
+  "generation_status": "produced",
+  "checks": {
+    "code_tests": {
+      "status": "not_applicable"
+    },
+    "verus": {
+      "status": "pass"
+    },
+    "spec_tests": {
+      "status": "not_applicable"
+    }
+  }
+}
