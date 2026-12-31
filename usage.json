@@ -6,15 +6,43 @@
   "verus_check_attempts_mean": 1.767,
   "verus_check_attempts_max": 8,
   "first_try_verus_pass": 176,
+  "llm_calls_total": 426,
+  "input_tokens_total": 2867335,
+  "cache_read_tokens_total": 50033300,
+  "output_tokens_total": 1327247,
   "batch_subagent_llm_calls_total": 370,
   "batch_subagent_input_tokens_total": 2447244,
   "batch_subagent_cache_read_tokens_total": 34096716,
   "batch_subagent_output_tokens_total": 1261918,
-  "notes": "Token totals sum all 15 batch subagent sessions (20 problems each). The 4 targeted coordinator repair steps (lc1925, cf688A, lc53, lc1438) occurred in the coordinator session and are captured in their respective per-problem traces/<pid>.jsonl files.",
+  "coordinator_session": {
+    "session_trace": "traces/sessions/coordinator.jsonl",
+    "step_index_range": [
+      587,
+      736
+    ],
+    "records": 150,
+    "time_range_utc": [
+      "2026-12-29T02:37:11Z",
+      "2026-12-29T03:21:10Z"
+    ],
+    "llm_calls": 56,
+    "input_tokens": 420091,
+    "cache_read_tokens": 15936584,
+    "output_tokens": 65329,
+    "generation_repair_and_eval_subset_steps_587_713": {
+      "llm_calls": 46,
+      "input_tokens": 378278,
+      "cache_read_tokens": 12399401,
+      "output_tokens": 46007
+    },
+    "note": "Complete, untruncated VeriContest Lite segment (step_index 587-736) of the multi-benchmark coordinator thread, covering cleanroom setup, batch dispatch, all 4 targeted repairs (lc1925, cf688A, lc53, lc1438), official score.py evaluation, and bundle/PR publishing; unrelated earlier/later benchmark work in the same chat thread (steps 0-586 and 737-1171) is excluded."
+  },
+  "notes": "Totals sum all 15 untruncated batch subagent sessions (traces/sessions/batch_01..15.jsonl, 370 LLM calls) plus the untruncated VeriContest Lite coordinator session segment (traces/sessions/coordinator.jsonl, 56 LLM calls, of which 46 occurred through final verification and official score.py evaluation). Zero records in traces/sessions/ are truncated.",
   "batches": [
     {
       "batch": "batch_01",
       "problems": 20,
+      "records": 91,
       "llm_calls": 24,
       "input_tokens": 193061,
       "cache_read_tokens": 2600846,
@@ -24,6 +52,7 @@
     {
       "batch": "batch_02",
       "problems": 20,
+      "records": 93,
       "llm_calls": 24,
       "input_tokens": 154304,
       "cache_read_tokens": 1992556,
@@ -33,6 +62,7 @@
     {
       "batch": "batch_03",
       "problems": 20,
+      "records": 100,
       "llm_calls": 25,
       "input_tokens": 207267,
       "cache_read_tokens": 2652644,
@@ -42,6 +72,7 @@
     {
       "batch": "batch_04",
       "problems": 20,
+      "records": 99,
       "llm_calls": 25,
       "input_tokens": 184699,
       "cache_read_tokens": 2526677,
@@ -51,6 +82,7 @@
     {
       "batch": "batch_05",
       "problems": 20,
+      "records": 104,
       "llm_calls": 28,
       "input_tokens": 209715,
       "cache_read_tokens": 3011084,
@@ -60,6 +92,7 @@
     {
       "batch": "batch_06",
       "problems": 20,
+      "records": 103,
       "llm_calls": 31,
       "input_tokens": 168047,
       "cache_read_tokens": 2600961,
@@ -69,6 +102,7 @@
     {
       "batch": "batch_07",
       "problems": 20,
+      "records": 93,
       "llm_calls": 21,
       "input_tokens": 176169,
       "cache_read_tokens": 2103185,
@@ -78,6 +112,7 @@
     {
       "batch": "batch_08",
       "problems": 20,
+      "records": 100,
       "llm_calls": 24,
       "input_tokens": 149535,
       "cache_read_tokens": 2251565,
@@ -87,6 +122,7 @@
     {
       "batch": "batch_09",
       "problems": 20,
+      "records": 92,
       "llm_calls": 22,
       "input_tokens": 140930,
       "cache_read_tokens": 2221727,
@@ -96,6 +132,7 @@
     {
       "batch": "batch_10",
       "problems": 20,
+      "records": 85,
       "llm_calls": 22,
       "input_tokens": 120139,
       "cache_read_tokens": 1716993,
@@ -105,6 +142,7 @@
     {
       "batch": "batch_11",
       "problems": 20,
+      "records": 85,
       "llm_calls": 21,
       "input_tokens": 107224,
       "cache_read_tokens": 1555413,
@@ -114,6 +152,7 @@
     {
       "batch": "batch_12",
       "problems": 20,
+      "records": 99,
       "llm_calls": 22,
       "input_tokens": 160399,
       "cache_read_tokens": 2097231,
@@ -123,6 +162,7 @@
     {
       "batch": "batch_13",
       "problems": 20,
+      "records": 92,
       "llm_calls": 26,
       "input_tokens": 201822,
       "cache_read_tokens": 2132443,
@@ -132,6 +172,7 @@
     {
       "batch": "batch_14",
       "problems": 20,
+      "records": 90,
       "llm_calls": 22,
       "input_tokens": 124980,
       "cache_read_tokens": 1896149,
@@ -141,6 +182,7 @@
     {
       "batch": "batch_15",
       "problems": 20,
+      "records": 101,
       "llm_calls": 33,
       "input_tokens": 148953,
       "cache_read_tokens": 2737242,
